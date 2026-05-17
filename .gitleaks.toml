@@ -1,0 +1,7 @@
+[allowlist]
+  description = "Global Allowlist"
+
+  paths = [
+    # Dev/CI cluster setup key for local test environments
+    '''kubevirtci/cluster-up/hack/common\.key$''',
+  ]
